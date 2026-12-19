@@ -1,0 +1,103 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  color: #f1f5f9;
+  background: #000;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { max-width: 900px; margin: 0 auto; padding: 2rem 1.25rem; }
+
+header, section {
+  color: #17212b;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 14px;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 4px 18px #fff1;
+}
+header h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); }
+header p { margin-top: .25rem; color: #526171; }
+
+nav { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+nav a {
+  display: inline-block;
+  padding: .45rem .8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  color: #174ea6;
+  text-decoration: none;
+}
+nav a:hover, nav a:focus-visible { background: #174ea6; color: #fff; }
+section { scroll-margin-top: 1rem; }
+section h2 { margin-top: 0; }
+
+.code-jeu {
+  max-width: 100%;
+  max-height: 420px;
+  overflow: auto;
+  padding: 1rem;
+  border: 1px solid #d8dee8;
+  border-radius: 10px;
+  color: #17212b;
+  background: #f5f7fa;
+  white-space: pre;
+  font-size: .875rem;
+}
+footer { padding: .5rem 0; text-align: right; color: #fff; font-size: .9rem; }
+
+@media (max-width: 600px) {
+  body { padding: 1rem .75rem; }
+  header, section { padding: 1rem; }
+}
+
+.back-to-top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 10;
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  color: #ffffff2a;
+  background: transparent;
+  font-size: 1.25rem;
+  line-height: 1;
+  text-decoration: none;
+}
+.back-to-top:hover, .back-to-top:focus-visible { color: #93c5fd; }
+
+
+
+.language-toggle {
+  padding: .45rem .8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  color: #174ea6;
+  background: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+.language-toggle:hover, .language-toggle:focus-visible { color: #fff; background: #174ea6; }
+
+header nav > a,
+header nav > .language-toggle {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: 2.75rem;
+  padding: .4rem .5rem;
+  white-space: nowrap;
+}
+
+.project-card h3 { margin-top: 0; }
+.project-card details { margin-top: 1rem; }
+.project-card summary { cursor: pointer; color: #174ea6; font-weight: 600; }
+
+.download-link { display: inline-block; padding: .5rem .85rem; border-radius: 7px; color: #fff; background: #174ea6; text-decoration: none; }
+.download-link:hover, .download-link:focus-visible { background: #1d4ed8; }
