@@ -1,0 +1,1003 @@
+Abaisser;Faire descendre à un niveau plus bas.
+Abandonner;Laisser tomber, renoncer à quelqu'un ou à quelque chose.
+Abasourdir;Provoquer une grande surprise, étourdir.
+Abattu;Qui a perdu son énergie, son courage ou sa force.
+Abeille;Insecte hyménoptère social produisant du miel et de la cire.
+Aberration;Écart de pensée, absurdité ou anomalie.
+Abîme;Gouffre très profond et impressionnant.
+Abolir;Annuler ou supprimer une loi, une coutume ou un usage.
+Abondance;Grande quantité de quelque chose, profusion.
+Abonnement;Convention par laquelle on s'assure l'accès régulier à un service.
+Abonder;Exister en très grande quantité.
+Abonner;Souscrire un contrat pour recevoir une prestation ou une publication régulière.
+Aborder;S'approcher de quelqu'un pour lui parler ou aborder un sujet.
+Aboutir;Arriver à un résultat, toucher à son terme.
+Aboyer;Émettre le cri caractéristique du chien.
+Abréger;Rendre plus court dans le temps ou dans l'espace.
+Abreuvé;Rassasié de liquide, ou submergé au sens figuré.
+Abreuvoir;Récipient dans lequel boivent les animaux.
+Abricot;Fruit comestible à chair orange et noyau lisse.
+Abri;Lieu où l'on est protégé des intempéries ou du danger.
+Abriter;Mettre à couvert, protéger.
+Abrogation;Annulation officielle d'une loi ou d'un décret.
+Abrupt;Dont la pente est très raide et escarpée.
+Absence;Fait de ne pas être présent dans un lieu.
+Absolu;Qui ne comporte aucune restriction ni limite.
+Absoudre;Pardonner une faute ou déclarer non coupable.
+Absorber;Faire pénétrer en soi un liquide, du gaz ou une substance.
+Abstrait;Qui ne relève pas de la réalité matérielle ou concrète.
+Absurde;Qui est contraire à la raison, au sens commun.
+Abuser;User excessivement ou de manière dommageable de quelque chose.
+Acajou;Bois précieux d'un brun rougeâtre utilisé en ébénisterie.
+Accabler;Surcharger au point de rendre faible ou impuissant.
+Accélérer;Augmenter la vitesse ou la rapidité d'un processus.
+Accent;Prononciation caractéristique d'une région ou d'un pays.
+Accepter;Consentir à recevoir ce qui est offert ou proposé.
+Accès;Voie permettant d'entrer dans un lieu ou d'atteindre un état.
+Accessible;Qui peut être atteint, abordé ou compris facilement.
+Accompagner;Se déplacer en même temps que quelqu'un d'autre.
+Accomplir;Mener à son terme une tâche ou un projet.
+Accord;Entente entre plusieurs personnes ou parties.
+Accorder;Donner son consentement ou harmoniser des éléments.
+Accourir;Venir en hâte vers un endroit.
+Accrocher;Fixer un objet à un support en hauteur.
+Accumuler;Empiler ou réunir en grande quantité au fil du temps.
+Acheter;Obtenir un bien ou un service en échange d'argent.
+Achever;Mener une action jusqu'à sa fin complète.
+Acide;Qui a une saveur piquante et aigre.
+Acquérir;Devenir propriétaire d'un bien par achat ou effort.
+Acquitter;Déclarer un prévenu non coupable ou régler une dette.
+Acte;Action accomplie de manière consciente ou document officiel.
+Acteur;Personne qui joue un rôle au théâtre ou au cinéma.
+Actif;Qui agit avec énergie, ou ensemble des biens d'une entité.
+Activité;Ensemble des actions et travaux déployés dans un domaine.
+Actuel;Qui appartient au temps présent.
+Adaptation;Modification pour s'ajuster à de nouvelles conditions.
+Adapter;Ajuster un élément à une situation ou un usage précis.
+Adéquat;Qui convient parfaitement à un besoin ou une situation.
+Adhérer;Être fortement fixé à une surface ou s'associer à une idée.
+Adjoint;Personne associée à une autre pour l'aider dans sa fonction.
+Admettre;Reconnaître comme vrai ou accepter dans un groupe.
+Admirer;Considérer avec un sentiment de plaisir et de respect.
+Adopter;Choisir de prendre sous sa responsabilité ou faire sien.
+Adorer;Rendre un culte divin ou aimer très passionnément.
+Adosser;Placer le dos ou l'arrière contre un support.
+Adresse;Indication du lieu de résidence ou habileté manuelle.
+Adroit;Qui fait preuve de compétence ou d'habileté manuelle.
+Adulte;Personne ou être vivant ayant atteint son plein développement.
+Adversaire;Personne qui s'oppose à une autre dans une lutte ou un jeu.
+Aérien;Qui se rapporte à l'air ou à l'aviation.
+Affaiblir;Diminuer la force physique, morale ou structurelle.
+Affaire;Activité commerciale, financière ou dossier particulier.
+Affecter;Attribuer une destination ou toucher émotionnellement.
+Affirmer;Soutenir vivement la vérité d'un fait.
+Affligeant;Qui cause une grande peine ou de la déception.
+Affliction;Peine profonde causée par un malheur.
+Affluer;Arriver en grand nombre ou en grande quantité.
+Affranchir;Libérer d'une contrainte ou payer le port d'un courrier.
+Affronter;Faire face avec courage à un danger ou un obstacle.
+Afin;Préposition exprimant le but ou l'intention.
+Agacer;Irriter légèrement ou énerver quelqu'un.
+Agent;Personne chargée d'exécuter une fonction ou une mission.
+Agencer;Disposer des éléments avec ordre et harmonie.
+Agile;Qui se déplace avec aisance et rapidité.
+Agir;Faire quelque chose, accomplir une action.
+Agiter;Secouer vivement ou troubler la tranquillité.
+Agonie;Derniers moments de la vie avant la mort.
+Agrafe;Petit élément métallique servant à assembler des feuilles.
+Agrandir;Rendre plus grand en dimensions ou en surface.
+Agréable;Qui procure du plaisir ou du bien-être.
+Agréer;Accepter ou approuver officiellement.
+Agressif;Qui manifeste de l'hostilité ou de la violence.
+Agricole;Qui concerne l'agriculture et les travaux des champs.
+Agrume;Fruit comestible comme l'orange, le citron ou le pamplemousse.
+Aide;Assistance apportée à quelqu'un en difficulté.
+Aider;Apporter son secours ou son soutien à quelqu'un.
+Aigle;Grand oiseau rapace diurne au bec crochu et à la vue perçante.
+Aigre;Qui présente une acidité désagréable au goût.
+Aigu;Qui se termine en pointe tranchante ou son très haut.
+Aiguille;Tige fine en acier utilisée pour la couture.
+Aile;Organe de vol chez les oiseaux et les insectes.
+Ailleurs;Dans un autre lieu que celui où l'on se trouve.
+Aimable;Qui a du charme, de la politesse et de la gentillesse.
+Aimer;Éprouver de l'affection ou de l'amour pour quelqu'un.
+Aîné;Personne plus âgée qu'une autre au sein d'une famille.
+Ainsi;De cette manière, par conséquent.
+Air;Mélange gazeux composant l'atmosphère terrestre.
+Aise;Sentiment de bien-être, de confort ou de commodité.
+Aisance;Facilité naturelle dans les manières ou les mouvements.
+Ajouter;Joindre un élément supplémentaire à ce qui existe déjà.
+Ajuster;Mettre en position exacte ou adapter précisément.
+Alarme;Signal d'avertissement en cas de danger ou d'urgence.
+Alchimie;Pratique ancienne visant à transformer les métaux en or.
+Alcool;Liquide issu de la fermentation des sucres.
+Alerte;Signal avertissant d'un danger imminent.
+Alésage;Opération d'usinage calibrant l'intérieur d'un tube.
+Aligner;Disposer des éléments sur une même ligne droite.
+Aliment;Substance consommée pour nourrir un organisme.
+Allégeance;Obligation de fidélité envers un souverain ou un État.
+Allégorie;Représentation concrète d'une idée abstraite.
+Aller;Se déplacer d'un endroit vers un autre.
+Alliance;Union contractée par engagement ou mariage.
+Allouer;Attribuer une somme d'argent ou une ressource.
+Allumer;Mettre le feu à quelque chose ou faire fonctionner un appareil.
+Allure;Vitesse de déplacement ou démarche d'une personne.
+Allusion;Mention indirecte faite à quelque chose ou quelqu'un.
+Alpaga;Mammifère d'Amérique du Sud recherché pour sa laine.
+Altérer;Modifier en détériorant ou en dénaturant.
+Alternative;Choix obligatoire entre deux propositions.
+Altitude;Élévation verticale d'un point par rapport au niveau de la mer.
+Amateur;Personne qui pratique une activité par plaisir.
+Ambassade;Représentation diplomatique d'un État à l'étranger.
+Ambiance;Atmosphère matérielle ou morale d'un lieu.
+Ambigu;Qui présente plusieurs sens possibles, peu clair.
+Ambition;Désir ardent de réussir ou d'obtenir un statut élevé.
+Amélioration;Changement positif augmentant la valeur d'une chose.
+Améliorer;Rendre meilleur en qualité ou en performance.
+Amender;Apporter des modifications pour améliorer un texte.
+Amener;Conduire quelqu'un vers un lieu ou déclencher un fait.
+Amer;Qui a une saveur rude et âpre comme le café sans sucre.
+Ameublement;Ensemble des meubles garnissant une habitation.
+Amical;Qui manifeste de l'amitié et de la bienveillance.
+Amidon;Glucide de réserve présent dans les végétaux.
+Amorce;Début d'une action ou dispositif de mise à feu.
+Amorphie;Absence de forme propre ou manque d'énergie.
+Amour;Sentiment d'affection profonde et d'attachement.
+Ampoule;Lobe en verre émettant de la lumière ou cloque sur la peau.
+Amputer;Couper chirurgicalement un membre ou une partie du corps.
+Amuser;Divertir ou provoquer le rire chez quelqu'un.
+Analyse;Étude minutieuse visant à décomposer un tout.
+Anéantir;Détruire totalement, réduire à zéro.
+Ancêtre;Personne dont on descend dans une lignée familiale.
+Ancien;Qui existe depuis longtemps ou qui a précédé.
+Ancre;Pièce lourde en fer immergée pour fixer un navire.
+Ange;Être spirituel intermédiaire entre Dieu et les hommes.
+Angle;Espace compris entre deux droites sécantes.
+Angoisse;Sentiment d'inquiétude profonde et oppressante.
+Animal;Être vivant doué de sensibilité et de mouvement.
+Animer;Donner de la vie, du mouvement ou de l'enthousiasme.
+Annonce;Communication publique informant d'un événement.
+Annuler;Rendre nul et non avenu un acte ou un rendez-vous.
+Anomalie;Déviation par rapport à la norme ou la règle.
+Anonyme;Dont l'identité ou le nom reste inconnu.
+Anxiété;État d'inquiétude et de tension nerveuse.
+Apaiser;Calmer un trouble, une douleur ou une émotion.
+Apercevoir;Voir indistinctement ou remarquer soudainement.
+Aperçu;Vision globale et rapide d'un sujet.
+Apogée;Point le plus élevé ou degré suprême de réussite.
+Appareil;Dispositif complexe conçu pour remplir une fonction.
+Apparence;Aspect extérieur sous lequel se présente une chose.
+Appartenir;Faire partie d'un ensemble ou être la propriété de.
+Appel;Action de faire venir quelqu'un par la voix ou le téléphone.
+Appeler;Désigner par un nom ou interpeller à distance.
+Applaudir;Frapper dans ses mains en signe d'approbation.
+Appliquer;Mettre une chose sur une autre ou mettre en pratique.
+Apporter;Transporter une chose vers un lieu ou une personne.
+Apprécier;Estimer la valeur de quelque chose ou aimer.
+Apprendre;Acquérir des connaissances ou des compétences.
+Approcher;Réduire la distance séparant deux objets ou personnes.
+Approuver;Donner son accord ou exprimer son contentement.
+Appui;Support physique ou soutien moral offert à quelqu'un.
+Appuyer;Exercer une pression sur un bouton ou soutenir une idée.
+Âpre;Rude au goût, au toucher ou au caractère.
+Aptitude;Capacité naturelle ou acquise à faire quelque chose.
+Arbre;Végétal lignifié possédant un tronc et des branches.
+Arc;Ligne courbe ou arme servant à lancer des flèches.
+Archaïque;Qui appartient à une époque ancienne, obsolète.
+Architecture;Art et technique de concevoir et construire des édifices.
+Archives;Ensemble des documents anciens conservés pour mémoire.
+Ardent;Qui brûle ou manifeste un enthousiasme passionné.
+Ardeur;Énergie vive et passionnée déployée dans une action.
+Argent;Métal précieux blanc ou moyen de paiement usuel.
+Argument;Raisonnement destiné à convaincre ou prouver.
+Aride;Qui manque d'eau et est impropre à la végétation.
+Arme;Instrument utilisé pour attaquer ou se défendre.
+Armée;Ensemble des forces militaires d'un État.
+Armoire;Meuble de rangement fermé par des portes.
+Arrêter;Interrompre un mouvement ou appréhender un suspect.
+Arrière;Partie située à l'opposé de l'avant.
+Arriver;Parvenir au terme d'un déplacement ou se produire.
+Arrogance;Attitude insolente et méprisante envers autrui.
+Art;Expression esthétique de la pensée et de la création.
+Article;Objet distinct ou section textuelle d'un journal ou contrat.
+Artisan;Professionnel exerçant un métier manuel à son compte.
+Artifice;Moyen ingénieux ou trompeur utilisé pour séduire.
+Artiste;Personne créant des œuvres d'art originales.
+Asile;Lieu de refuge assurant la protection et la sécurité.
+Aspect;Apparence extérieure d'une personne ou d'une chose.
+Aspirer;Inhaler de l'air ou ambitionner un objectif.
+Assaillir;Attaquer vivement et brusquement.
+Assassiner;Tuer quelqu'un de manière préméditée.
+Assembler;Réunir plusieurs pièces ou personnes en un tout.
+Assécher;Priver d'eau ou rendre sec un terrain.
+Assis;En position où le corps repose sur ses fesses.
+Babouche;Chaussure traditionnelle en cuir souple sans quartier ni talon.
+Baccalauréat;Diplôme sanctionnant la fin des études secondaires.
+Badigeonner;Enduire une surface d'une couche de peinture ou de liquide.
+Bagage;Ensemble des coffres et sacs emportés en voyage.
+Bagarre;Lutte physique violente entre plusieurs personnes.
+Bague;Anneau de métal précieux porté au doigt.
+Bahut;Grand meuble ancien servant de buffet ou de coffre.
+Baisser;Diminuer la hauteur, le niveau ou le volume.
+Balance;Instrument servant à mesurer la masse d'un corps.
+Balayer;Nettoyer le sol à l'aide d'un balai.
+Balise;Dispositif servant à guider, signaler ou délimiter.
+Ballon;Sphère gonflable utilisée pour les jeux ou le transport aérien.
+Banal;Qui manque d'originalité, ordinaire et courant.
+Banc;Siège allongé pouvant accueillir plusieurs personnes.
+Bande;Bandeau de tissu ou groupe de personnes réunies.
+Banque;Établissement financier gérant les dépôts et crédits.
+Baptême;Sacrement marquant l'entrée dans une communauté religieuse.
+Barque;Petite embarcation sans pont mûe à la rame ou au moteur.
+Barrage;Obstacle artificiel retenant les eaux d'un cours d'eau.
+Barrière;Structure fermant un passage ou marquant une limite.
+Base;Partie inférieure sur laquelle repose une structure.
+Bassin;Grand récipient ouvert ou étendue d'eau naturelle.
+Bâtiment;Grande construction destinée à l'habitation ou aux activités.
+Bâtir;Construire un édifice selon un plan établi.
+Bâton;Morceau de bois long et cylindrique.
+Batterie;Ensemble de acumulateurs fournissant du courant électrique.
+Battre;Frapper de manière répétée ou vaincre un adversaire.
+Bavard;Qui parle beaucoup et volontiers.
+Beau;Qui éveille un sentiment d'admiration esthétique.
+Beaucoup;En grande quantité ou à un degré élevé.
+Bébé;Très jeune enfant dès sa naissance.
+Bec;Organe corné formant la bouche des oiseaux.
+Bénéfice;Gain financier ou avantage tiré d'une situation.
+Bénévolat;Activité accomplie sans rechercher de rémunération.
+Besoin;Exigence née d'un manque vital ou psychologique.
+Béton;Matériau de construction composé de granulats et liant.
+Beurre;Matière grasse issue du barattage de la crème de lait.
+Bibliothèque;Lieu ou meuble regroupant une collection de livres.
+Bien;De manière satisfaisante ou ensemble des possessions.
+Bienfait;Action charitable ou effet favorable d'une chose.
+Bijou;Objet de parure précieux fait de métaux ou pierres fines.
+Billet;Titre imprimé donnant accès à un transport ou spectacle.
+Biologie;Science étudiant les êtres vivants et leur fonctionnement.
+Bizarre;Qui sort de l'ordinaire et suscite l'étonnement.
+Blanc;Couleur de la neige ou de la lumière pure.
+Blesser;Causer une lésion physique ou une peine morale.
+Blessure;Lésion faite aux tissus vivants du corps.
+Bleu;Couleur du ciel dégagé en plein jour.
+Bloc;Masse solide et compacte d'une seule pièce.
+Bloquer;Empêcher le mouvement ou le fonctionnement de quelque chose.
+Blond;Qui a les cheveux d'une couleur jaunâtre ou dorée.
+Bois;Matière compacte formant le tronc et branches des arbres.
+Boisson;Tout liquide utilisable pour se désaltérer.
+Boîte;Récipient rigide muni d'un couvercle.
+Bol;Récipient creux sans anse servant à contenir des liquides.
+Bombe;Engin explosif composé de charge et d'un détonateur.
+Bon;Qui présente des qualités positives et morales.
+Bonheur;État de satisfaction complète et durable.
+Bord;Limite extérieure d'une surface ou d'un objet.
+Bordure;Bande marquant la limite d'un espace.
+Bouche;Ouverture du visage servant à la mastication et parole.
+Bouchon;Obturateur servant à fermer un flacon ou une bouteille.
+Boucler;Fermer au moyen d'une boucle ou terminer une tâche.
+Bouclier;Arme défensive portée au bras pour se protéger.
+Boue;Mélange d'eau et de terre formant une pâte glissante.
+Bougie;Source de lumière faite d'une mèche entourée de cire.
+Bouillir;Passer de l'état liquide à l'état gazeux sous la chaleur.
+Boulanger;Artisan qui fabrique et vend du pain.
+Boule;Corps solide parfaitement sphérique.
+Boulevard;Large voie urbaine souvent bordée d'arbres.
+Bourse;Sacoche ou marché financier où s'échangent des titres.
+Boussole;Instrument d'orientation comportant une aiguille aimantée.
+Boutique;Magasin de commerce où l'on vend des marchandises.
+Bouton;Petite pièce servant à fermer un vêtement ou déclencher un circuit.
+Branche;Division du tronc d'un arbre ou secteur d'activité.
+Bras;Membre supérieur du corps humain allant de l'épaule à la main.
+Brave;Qui fait preuve de courage face au danger.
+Brevet;Titre délivré assurant la propriété d'une invention.
+Brique;Bloc de terre cuite utilisé en construction.
+Briller;Émettre ou réfléchir de la lumière avec éclat.
+Brise;Vent léger et rafraîchissant.
+Briser;Rompre brutalement un objet en plusieurs morceaux.
+Broder;Exécuter des motifs décoratifs avec des fils sur un tissu.
+Bronze;Alliage d'acier et de cuivre de couleur brune.
+Brosse;Outil muni de poils servant à nettoyer ou coiffer.
+Brouillard;Gouttelettes d'eau en suspension réduisant la visibilité.
+Bruit;Sensation auditive produite par des vibrations acoustiques.
+Brûler;Consumer par le feu ou détruire par la chaleur.
+Brume;Brouillard léger et peu dense.
+Brun;Couleur sombre tirant sur le marron.
+Brut;Qui est à l'état naturel, sans transformation.
+Brutal;Qui agit avec une violence soudaine et sans ménagement.
+Buisson;Touffe d'arbustes à tiges ramifiées dès la base.
+Bureau;Meuble de travail ou pièce réservée aux activités administratives.
+But;Objectif que l'on vise ou cage dans un jeu de ballon.
+Cabane;Petite construction rustique faite de bois ou terre.
+Cabinet;Pièce de travail d'un professionnel libéral.
+Câble;Assemblage de fils métalliques ou textiles très résistant.
+Cacher;Dissimuler un objet ou une information aux yeux des autres.
+Cadeau;Objet offert à quelqu'un pour lui faire plaisir.
+Cadre;Structure entourant un objet ou limites d'une action.
+Café;Graine torréfiée du caféier ou boisson préparée avec.
+Cage;Enclos gragé servant à détenir des animaux.
+Cahier;Assemblage de feuilles de papier reliées ensemble.
+Caisse;Coffre en bois ou carton servant au transport ou rangement.
+Calculer;Effectuer des opérations mathématiques sur des nombres.
+Calme;Qui est paisible, exempt d'agitation ou de bruit.
+Calmer;Ramener à la tranquillité ou apaiser une douleur.
+Camion;Grand véhicule automobile destiné au transport de marchandises.
+Campagne;Ensemble des espaces ruraux hors des grandes villes.
+Canal;Voie d'eau artificielle ou canalisation de fluide.
+Candidat;Personne qui postule un emploi, un titre ou un mandat.
+Canon;Tube métallique d'une arme servant à guider un projectile.
+Cap;Pointe de terre avancée dans la mer ou direction suivie.
+Capable;Qui a les aptitudes et compétences requises.
+Capacité;Volume qu'un récipient peut contenir ou aptitude.
+Capitaine;Personne qui commande un navire ou une équipe.
+Capital;Ensemble des ressources financières ou ville principale.
+Capturer;Saisir ou rendre prisonnier par la force.
+Caractère;Ensemble des traits psychologiques ou lettre d'imprimerie.
+Carbone;Élément chimique à la base de toute chimie organique.
+Cargaison;Ensemble des marchandises transportées par un navire.
+Carrière;Suite d'étapes dans la vie professionnelle ou extraction de pierre.
+Carte;Feuille rigide comportant des illustrations ou données.
+Carton;Matériau rigide et léger fabriqué à partir de pâte à papier.
+Cascade;Chute d'eau naturelle descendant d'une falaise.
+Casque;Protection rigide portée sur la tête.
+Casser;Rompre brutalement un objet fragile.
+Catalogue;Liste ordonnée d'objets, de livres ou d'articles.
+Catastrophe;Événement tragique causant de grands dégâts.
+Catégorie;Ensemble d'éléments regroupés selon des critères communs.
+Cause;Ce qui produit un effet ou raison d'agir.
+Causer;Être à l'origine d'un fait ou parler familièrement.
+Caution;Garantie financière ou morale apportée à une obligation.
+Cavalier;Personne qui monte à cheval.
+Cave;Pièce souterraine d'un bâtiment servant au stockage.
+Céder;Laisser la place à quelqu'un ou abandonner un droit.
+Ceinture;Bande d'étoffe ou de cuir entourant la taille.
+Célèbre;Qui jouit d'une grande renommée auprès du public.
+Célébrer;Marquer un événement par une cérémonie solennelle.
+Cellule;Unité biologique fondamentale des êtres vivants.
+Cendre;Résidu solide restant après la combustion complète.
+Centrale;Établissement produisant de l'énergie électrique.
+Centre;Point situé à égale distance des bords d'une surface.
+Cercle;Ligne courbe fermée dont tous les points sont équidistants du centre.
+Cérémonie;Ensemble de formalités solennelles pour un événement.
+Certain;Qui est indubitable, sans le moindre doute.
+Certificat;Document officiel attestant d'un fait ou d'une capacité.
+Cerveau;Organe principal du système nerveux logé dans le crâne.
+Chaîne;Suite de maillons métalliques reliés entre eux.
+Chair;Tissu musculaire et conjonctif du corps humain ou animal.
+Chaise;Siège individuel muni d'un dossier et sans bras.
+Chaleur;Sensation produite par la température élevée d'un corps.
+Chambre;Pièce d'une habitation réservée au sommeil.
+Champ;Étendue de terre cultivée ou domaine d'étude.
+Chance;Événement favorable attribué au hasard.
+Changer;Modifier l'état, la forme ou la nature d'une chose.
+Chanson;Œuvre musicale chantée composée d'un texte et mélodie.
+Chapeau;Coiffure de formes variées destinée à couvrir la tête.
+Chaque;Chacun des éléments d'un groupe pris individuellement.
+Charge;Masse portée par un véhicule ou obligation morale.
+Charger;Placer un poids sur un support ou remplir d'énergie.
+Charme;Attrait singulier qui séduit et captive l'esprit.
+Chasse;Action de rechercher et poursuivre des animaux sauvages.
+Chasser;Poursuivre des animaux pour les capturer ou rejeter.
+Chat;Mammifère carnivore domestique au corps souple et agissant.
+Château;Grande demeure seigneuriale fortifiée ou somptueuse.
+Chaud;Qui a une température nettement supérieure à la moyenne.
+Chef;Personne qui dirige une organisation ou un groupe.
+Chemin;Voie étroite aménagée pour le passage des piétons.
+Chemise;Vêtement en tissu léger couvrant le buste.
+Chèque;Titre de paiement écrit adressé à une banque.
+Cher;Qui a un prix élevé ou qui est aimé profondément.
+Chercher;Tenter de trouver un objet, une personne ou une réponse.
+Cheval;Grand mammifère herbivore possédant un seul doigt par membre.
+Cheveu;Poil poussant sur le cuir chevelu humain.
+Chien;Mammifère carnivore domestique très fidèle à l'homme.
+Chiffre;Symbole servant à écrire les nombres.
+Chimie;Science étudiant la composition et réactions de la matière.
+Choisir;Prendre une option parmi plusieurs alternatives.
+Choix;Action d'opter pour une possibilité au détriment des autres.
+Chose;Ce qui a une existence concrète ou abstraite sans nom précis.
+Chute;Fait de tomber rapidement vers le sol.
+Cible;Objet visé par un tir ou public visé par une action.
+Ciel;Espace visible au-dessus de nos têtes.
+Ciment;Liant hydraulique en poudre utilisé en maçonnerie.
+Cimetière;Lieu aménagé où l'on enterre les morts.
+Cinéma;Art et industrie du film ou salle de projection.
+Circuit;Parcours fermé suivi par un fluide, courant ou mobile.
+Circuler;Se déplacer d'un point à un autre dans un réseau.
+Cire;Substance grasse sécrétée par les abeilles ou synthétique.
+Citer;Rapporter les paroles exactes d'un auteur ou mentionner.
+Cité;Grande ville ou quartier d'habitation spécifique.
+Citoyen;Membre d'un État jouissant de droits civiques.
+Citron;Fruit acide à écorce jaune du citronnier.
+Civil;Qui concerne les citoyens et la vie publique non militaire.
+Clair;Qui reçoit une grande quantité de lumière, limpide.
+Clarté;Lumière nette qui permet de bien voir les objets.
+Classe;Ensemble d'élèves regroupés ou niveau social.
+Classique;Qui sert de modèle traditionnel de perfection.
+Clé;Instrument métallique servant à actionner une serrure.
+Client;Personne qui achète un bien ou bénéficie d'un service.
+Climat;Ensemble des conditions météorologiques d'une région.
+Cloche;Instrument creux en métal produisant un son en vibrant.
+Clôture;Barrière fermant un espace ou fin d'un événement.
+Club;Association de personnes partageant un même intérêt.
+Code;Ensemble de lois, de règles ou de symboles secrets.
+Couleur;Impression visuelle produite par la lumière sur l’œil.
+Cœur;Organe musculaire assurant la circulation du sang.
+Coffre;Meuble rigide avec couvercle servant de rangement.
+Coin;Espace formé par la rencontre de deux parois.
+Col;Partie d'un vêtement entassée autour du cou ou passage montagneux.
+Colère;Émotion violente manifestant un grand mécontentement.
+Colle;Substance adhésive servant à fixer des éléments.
+Collectif;Qui concerne un groupe de personnes réunies.
+Colline;Élévation naturelle de terrain d'altitude modérée.
+Colonne;Pilier vertical servant de support ou alignement.
+Combat;Lutte physique ou armée entre deux forces.
+Combattre;Lutter activement contre un ennemi ou un mal.
+Combien;Indique une quantité ou une valeur numérique.
+Combinaison;Assemblage d'éléments formant un tout ou vêtement unique.
+Combler;Remplir complètement un creux ou satisfaire un désir.
+Comité;Groupe de personnes désignées pour étudier une question.
+Commande;Ordre d'achat de marchandises ou dispositif de contrôle.
+Commander;Donner un ordre impératif ou demander un service.
+Comme;Indique la comparaison, le moyen ou la cause.
+Commencer;Entreprendre la première étape d'une action.
+Comment;Indique de quelle manière une chose se réalise.
+Commerce;Activité consistant à acheter et vendre des biens.
+Commettre;Accomplir une action blâmable ou un crime.
+Commun;Qui appartient à plusieurs personnes ou est ordinaire.
+Communication;Transmission d'informations entre émetteur et récepteur.
+Compagnie;Présence aux côtés de quelqu'un ou entreprise.
+Compagnon;Personne qui partage la vie ou la route d'une autre.
+Comparer;Examiner plusieurs objets pour en déceler les ressemblances.
+Compatibilité;Caractère de ce qui peut exister en harmonie.
+Compenser;Équilibrer un effet négatif par un apport positif.
+Compétence;Aptitude reconnue dans un domaine spécifique.
+Complet;Qui ne manque d'aucun élément nécessaire.
+Complexe;Qui comporte de nombreux éléments imbriqués.
+Comporter;Être composé de certains éléments ou agir.
+Composer;Former un tout en assemblant des parties.
+Comprendre;Saisir le sens de quelque chose ou inclure.
+Compte;Décompte numérique ou état financier bancaire.
+Compter;Dénombrer des unités ou calculer une somme.
+Compteur;Appareil mesurant la consommation d'un fluide.
+Concept;Représentation mentale abstraite d'un objet.
+Concevoir;Imaginer et élaborer dans son esprit un projet.
+Conclure;Mener une affaire à sa fin ou tirer une leçon.
+Conclusion;Dernière partie d'un ouvrage ou décision finale.
+Concours;Épreuve sélective récompensant les meilleurs candidats.
+Bétonner;Couvrir ou renforcer une structure avec du béton.
+Blocage;Action d'interrompre le fonctionnement ou le passage.
+Bousculer;Heurter involontairement ou précipiter les événements.
+Bravement;Faire preuve d'assurance et de fermeté d'âme.
+Cadencer;Régler une action selon un rythme régulier.
+Calibrer;Mesurer avec précision la taille d'un élément.
+Camoufler;Masquer ou rendre invisible dans un environnement.
+Canaliser;Diriger un fluide ou une énergie dans une voie nette.
+Capituler;Cesser toute résistance et se rendre à l'ennemi.
+Caractériser;Constituer le trait distinctif d'une personne ou chose.
+Cartographier;Relever les contours géographiques d'un territoire.
+Cibler;Orienter précisément une action vers un objectif délimité.
+Clairsemer;Disperser des éléments de manière très espacée.
+Clarifier;Rendre limpide, compréhensible ou sans ambiguïté.
+Climatiser;Régler la température et l'humidité d'un espace fermé.
+Cloner;Reproduire à l'identique un organisme ou un fichier.
+Codifier;Organiser des règles ou principes en un ensemble structuré.
+Cohriter;Partager avec d'autres la possession ou la gestion d'un bien.
+Coincer;Bloquer étroitement un objet dans un espace réduit.
+Collaborer;Travailler conjointement avec d'autres personnes à un projet.
+Collectionner;Réunir méthodiquement des objets d'une même catégorie.
+Coloniser;S'installer sur un territoire pour en exploiter les ressources.
+Colorer;Appliquer une teinte ou modifier la couleur naturelle.
+Combiner;Assembler des éléments variés selon un arrangement calculé.
+Commercialiser;Mettre un produit ou un service sur le marché de la vente.
+Commémorer;Rappeler par une cérémonie le souvenir d'un fait marquant.
+Communiquer;Transmettre une pensée, un signal ou un sentiment à autrui.
+Commuter;Changer la trajectoire d'un courant ou passer d'un état à l'autre.
+Compacter;Compresser une matière pour en réduire le volume occupé.
+Comparaitre;Se présenter en personne devant un juge ou un tribunal.
+Compartimenter;Diviser un ensemble en plusieurs espaces isolés.
+Compiler;Rassembler des textes ou exécuter du code informatique.
+Compléter;Ajouter ce qui manque pour rendre un tout parfait.
+Compliquer;Rendre plus difficile, confus ou élaboré.
+Compresser;Exercer une pression forte pour réduire la taille d'un corps.
+Compromettre;Exposer un bien ou une situation à un risque grave.
+Comptabiliser;Enregistrer des sommes ou données dans des livres de comptes.
+Concentrer;Rassembler en un même point ou focaliser son esprit.
+Conceptualiser;Formuler sous forme de notions abstraites et structurées.
+Concerner;Avoir un rapport direct ou intéresser une personne.
+Concilier;Rapprocher des personnes ou idées qui s'opposent.
+Conconcocter;Préparer avec soin ou combiner habilement un projet.
+Concrétiser;Donner une forme réelle et matérielle à une pensée.
+Condamner;Prononcer une peine de justice ou réprouver un acte.
+Condenser;Passer de l'état gazeux à l'état liquide ou résumer.
+Conditionner;Mettre dans un emballage adapté ou influencer l'esprit.
+Conduire;Mener un véhicule ou guider un groupe d'individus.
+Confectionner;Fabriquer de manière artisanale ou industrielle un objet.
+Conférer;Accorder une distinction, un titre ou une qualité particulière.
+Confesser;Avouer une faute, un péché ou une vérité cachée.
+Confier;Remettre un objet ou un secret avec une totale confiance.
+Configurer;Organiser les paramètres de fonctionnement d'un outil.
+Confiner;Maintenir enfermé dans des limites strictement définies.
+Confirmer;Attester la véracité d'une information ou d'une décision.
+Confisquer;Saisir d'autorité un bien au profit de l'administration.
+Conformer;Rendre semblable ou ajuster par rapport à une norme.
+Confronter;Mettre face à face des personnes, avis ou éléments de preuve.
+Confondre;Prendre à tort une personne ou chose pour une autre.
+Congeler;Abaiser la température d'un liquide jusqu'à sa solidification.
+Conjoindre;Associer étroitement deux éléments ou principes.
+Conjuguer;Varier les formes d'un verbe ou associer des efforts.
+Connecter;Relier deux circuits ou appareils pour établir un échange.
+Consacrer;Dédier entièrement du temps, des ressources ou son énergie.
+Conseiller;Recommander à quelqu'un une ligne de conduite avisée.
+Conserver;Garder en bon état sans altération au fil du temps.
+Consolider;Rendre plus solide, stable et résistant un ensemble.
+Consommer;Utiliser une ressource jusqu'à son épuisement complet.
+Constater;Remarquer la réalité incontestable d'un fait précis.
+Constituer;Former les éléments constitutifs de base d'un ensemble.
+Construire;Assembler des matériaux selon un plan d'architecture précis.
+Consulter;Demander l'avis d'un expert ou lire un document de référence.
+Contacter;Entrer en relation par écrit ou oralement avec quelqu'un.
+Contaminer;Souiller par un agent infectieux ou une matière toxique.
+Contempler;Observer avec attention et une admiration profonde.
+Contenir;Avoir en soi dans son espace interne ou retenir un élan.
+Contester;Remettre en question la validité ou la vérité d'un fait.
+Continuer;Poursuivre une action sans interruption ni arrêt.
+Contourner;Faire le tour d'un obstacle ou éviter une règle établie.
+Contracter;Resserrer des muscles ou souscrire un engagement légal.
+Contrarier;S'opposer au déroulement d'un souhait ou énerver.
+Contraster;Faire ressortir des différences frappantes entre deux objets.
+Contrebalancer;Équilibrer une force par une force opposée égale.
+Contredire;Affirmer le contraire de ce qui a été dit par autrui.
+Contrôler;Vérifier la régularité d'un système ou maîtriser son comportement.
+Convaincre;Amener quelqu'un à adhérer pleinement à une idée.
+Convenir;Être adapté à un besoin ou tomber d'accord sur un point.
+Convertir;Changer la forme, la monnaie ou la croyance d'un être.
+Convoquer;Demander officiellement à quelqu'un de se présenter à un lieu.
+Coopérer;Participer volontairement à un travail d'intérêt commun.
+Coordonner;Organiser plusieurs actions de manière cohérente et efficace.
+Copier;Reproduire fidèlement un modèle écrit ou visuel.
+Corriger;Eliminer les erreurs présentes dans un texte ou travail.
+Corroborer;Apporter des preuves supplémentaires confirmant une thèse.
+Corrompre;Altérer l'intégrité morale d'une personne par des cadeaux.
+Coudre;Assembler des tissus au moyen d'un fil et d'une aiguille.
+Couper;Séparer en plusieurs morceaux à l'aide d'un outil tranchant.
+Courber;Faire prendre une forme arrondie à un objet droit.
+Courir;Se déplacer rapidement par de petites foulées suspendues.
+Coûter;Exiger le paiement d'une somme d'argent déterminée.
+Couvrir;Placer un objet sur un autre pour le protéger ou masquer.
+Cracher;Expulser de la salive ou des sécrétions par la bouche.
+Craindre;Redouter un danger, une douleur ou un événement néfaste.
+Craquer;Céder sous une forte pression en produisant un bruit sec.
+Créer;Faire exister ce qui n'existait pas encore auparavant.
+Creuser;Retirer de la matière pour former une cavité profonde.
+Crier;Émettre un son fort et aigu par la voix humaine.
+Critiquer;Émettre un jugement évaluatif sur une œuvre ou conduite.
+Croire;Tenir pour vrai sans forcément en avoir la preuve matérielle.
+Croiser;Placer en forme de croix ou rencontrer au passage.
+Croître;Augmenter progressivement en taille, volume ou valeur.
+Cueillir;Détacher une fleur ou un fruit de sa tige végétale.
+Cuisiner;Préparer des aliments en les combinant et chauffant.
+Cultiver;Travailler la terre pour y faire pousser des végétaux.
+Cumuler;Associer plusieurs fonctions ou charges simultanément.
+Danser;Exécuter des mouvements du corps cadencés sur de la musique.
+Dater;Indiquer le moment précis de la réalisation d'un écrit.
+Débats;Échanges d'arguments contradictoires sur un sujet donné.
+Débattre;Discuter vivement en opposant divers points de vue.
+Déblayer;Dégager un espace encombré de décombres ou de neige.
+Débloquer;Libérer un mécanisme coincé ou verser des fonds bloqués.
+Déborder;Franchir les bords d'un récipient par excès de liquide.
+Déposer;Placer un objet quelque part ou faire un dépôt légal.
+Dépouiller;Enlever ce qui couvre ou analyser des documents.
+Dériver;Obtenir à partir d'une source ou s'écarter de sa trajectoire.
+Dérouler;Déployer ce qui était enroulé sur lui-même.
+Désigner;Indiquer précisément une personne ou chose par son nom.
+Dessiner;Représenter des formes sur une surface au moyen de traits.
+Détruire;Démolir entièrement une structure ou anéantir un objet.
+Développer;Faire croître, étendre ou expliciter un raisonnement.
+Deviner;Trouver par intuition ce qui est caché ou inconnu.
+Eau;Liquide transparent, inodore et indispensable à la vie.
+Écho;Répétition d'un son causée par la réflexion d'une onde acoustique.
+Éclairer;Apporter de la lumière dans un espace sombre.
+École;Établissement où l’on dispense un enseignement.
+Écouter;Prêter attention aux sons perçus par l'ouïe.
+Écrire;Tracer des signes ou mots représentatifs d'une langue.
+Effacer;Faire disparaître une trace, un trait ou un enregistrement.
+Élire;Choisir un représentant au moyen d'un vote formel.
+Emballer;Envelopper un objet dans un matériau de protection.
+Embrasser;Serrer dans ses bras ou poser ses lèvres en signe d'affection.
+Émettre;Produire et diffuser un signal, une onde ou un avis.
+Empiler;Placer des objets les uns au-dessus des autres.
+Employer;Utiliser un outil ou occuper une personne contre salaire.
+Emporter;Prendre un objet avec soi en quittant un endroit.
+Emprunter;Obtenir à titre d'emprunt temporaire un bien ou de l'argent.
+Encadrer;Placer dans un cadre ou entourer une équipe d'instructeurs.
+Encaisser;Recevoir le paiement d'une somme ou subir un choc.
+Enchaîner;Lier avec des chaînes ou combiner des actions à la suite.
+Éclaircir;Rendre plus clair ou dissiper des doutes.
+Éclater;Se briser violemment en plusieurs fragments.
+Économiser;Mettre de l'argent de côté en réduisant ses dépenses.
+Écraser;Presser fortement jusqu'à déformer ou anéantir.
+Éditer;Publier un livre ou modifier un fichier informatique.
+Éduquer;Former l'esprit et le caractère d'un enfant ou individu.
+Effectuer;Mener à bien une tâche, un calcul ou une opération.
+Effrayer;Provoquer une sensation de peur soudaine chez quelqu'un.
+Élever;Hisser vers le haut ou prendre soin d'un enfant qui grandit.
+Éliminer;Supprimer complètement un élément indésirable d'un groupe.
+Éloigner;Augmenter la distance séparant deux points ou personnes.
+Embarquer;Monter à bord d'un navire, d'un avion ou d'un véhicule.
+Embellir;Rendre plus beau en ajoutant des ornements.
+Embraser;Allumer un feu intense ou passionner les esprits.
+Emmener;Conduire une personne d'un lieu vers un autre.
+Émotionner;Provoquer un sentiment vif et passager chez quelqu'un.
+Empêcher;Faire obstacle à la réalisation d'une action.
+Empreindre;Marquer d'une empreinte profonde et durable.
+Encourager;Donner du courage et de la confiance pour agir.
+Endommager;Causer des dégâts matériels à un bien ou une structure.
+Enfermer;Mettre dans un espace clos dont on ne peut sortir.
+Enfiler;Glisser un fil dans le chat d'une aiguille ou passer un vêtement.
+Enflammer;Allumer le feu ou susciter une grande passion.
+Enfoncer;Pousser profondément vers le bas ou l'intérieur.
+Engager;Promettre de faire ou embaucher un nouvel employé.
+Engendrer;Donner la vie ou être la cause première d'un phénomène.
+Enlever;Ôter un vêtement ou retirer un objet de sa place.
+Enregistrer;Inscrire sur un registre ou sauvegarder un fichier audio.
+Enseigner;Transmettre des connaissances structurées à des élèves.
+Entendre;Percevoir les sons ou comprendre le sens d'un discours.
+Enterrer;Déposer dans le sol un corps ou un objet avant de recouvrir.
+Entraîner;Exercer à une pratique ou entraîner le mouvement d'un autre.
+Entreprendre;Commencer la réalisation d'une œuvre complexe.
+Entretenir;Maintenir en bon état de fonctionnement un matériel.
+Envelopper;Recouvrir complètement de papier, de tissu ou d'un film.
+Envisager;Considérer une possibilité future avec attention.
+Épargner;Économiser des ressources ou ménager une personne.
+Épeler;Nommer une par une les lettres composant un mot.
+Épingler;Fixer au moyen d'une épingle sur un support.
+Éplucher;Retirer la peau d'un fruit ou d'un légume.
+Éprouver;Ressentir une émotion ou soumettre à un test dur.
+Épuiser;Vider entièrement une réserve ou fatiguer grandement.
+Équilibrer;Répartir les masses de manière à maintenir la stabilité.
+Équiper;Fournir le matériel nécessaire à une activité.
+ÉRiger;Construire et dresser verticalement un monument.
+Escalader;Grimper le long d'une paroi rocheuse ou d'un mur.
+Espérer;Attendre la réalisation d'un événement souhaité.
+Essayer;Tester un vêtement ou tenter une action délicate.
+Essuyer;Sécher ou nettoyer en frottant avec un linge.
+Établir;Installer solidement ou démontrer scientifiquement un fait.
+Éteindre;Faire cesser la combustion d'un feu ou éteindre un appareil.
+Étendre;Déployer sur une surface plus grande ou étaler.
+Étonner;Provoquer la surprise par un événement inattendu.
+Étouffer;Empêcher de respirer ou étouffer un scandale.
+Étudier;Consacrer son esprit à l'apprentissage d'une science.
+Évaluer;Estimer la valeur, la quantité ou la qualité d'une chose.
+Éviter;Faire en sorte de ne pas rencontrer un danger ou obstacle.
+Évoquer;Rappeler le souvenir d'une chose ou l'ébaucher.
+Examiner;Observer très attentivement pour contrôler la conformité.
+Exécuter;Accomplir un ordre ou faire fonctionner un programme.
+Exposer;Présenter aux yeux du public ou soumettre à un risque.
+Exprimer;Manifester sa pensée par la parole, l'écriture ou l'art.
+Fabriquer;Transformer des matières premières en objets finis.
+Faciliter;Rendre plus simple l'exécution d'une tâche.
+Façonner;Donner une forme donnée à une matière malléable.
+Faillir;Être sur le point de commettre une erreur ou échouer.
+Faire;Accomplir une action, réaliser ou fabriquer.
+Famille;Ensemble de personnes unies par des liens de parenté.
+Féliciter;Exprimer ses compliments à quelqu'un pour un succès.
+Femme;Personne adulte de sexe féminin.
+Fendre;Séparer un corps dur dans le sens de ses fibres.
+Fermer;Obstruer un passage pour interdire l'accès.
+Feu;Phénomène de combustion qui produit chaleur et lumière.
+Feuilleter;Tourner rapidement les pages d'un livre ou magazine.
+Fier;Se reposer sur la valeur ou la parole de quelqu'un.
+Figer;Rendre solide un liquide en le refroidissant.
+Figurer;Apparaître sous forme de dessin ou être présent sur une liste.
+Filer;Transformer des fibres en fil ou se déplacer rapidement.
+Filmer;Enregistrer des images animées au moyen d'une caméra.
+Filtrer;Faire passer un fluide à travers un corps poreux.
+Finaliser;Apporter la dernière touche pour achever un travail.
+Fixer;Attacher solidement ou déterminer une date précise.
+Fleur;Partie souvent colorée d’une plante, où se forment les graines.
+Flotter;Maintenir un corps à la surface d'un liquide.
+Fonctionner;Remplir sa fonction ou marcher correctement.
+Fonder;Créer les bases d'une institution ou s'appuyer sur une idée.
+Fondre;Passer de l'état solide à l'état liquide par la chaleur.
+Forcer;Utiliser la contrainte physique ou morale pour obtenir un fait.
+Forger;Travailler le métal à chaud en le frappant avec un marteau.
+Formuler;Exprimer une idée de manière claire et explicite.
+Fournir;Apporter les éléments nécessaires à un besoin donné.
+Franchir;Passer par-dessus un obstacle ou traverser une limite.
+Frapper;Heurter brutalement avec le poing, la main ou un outil.
+Freiner;Ralentir la vitesse d'un véhicule en actionnant les freins.
+Frotter;Deplacer un objet sur un autre en appuyant fort.
+Fuir;S'éloigner rapidement pour échapper à un danger.
+Gagner;Obtenir une victoire, un prix ou de l'argent par le travail.
+Garantir;Assurer la qualité d'un bien ou la réalisation d'un fait.
+Garçon;Enfant ou jeune personne de sexe masculin.
+Garder;Conserver sous sa garde ou maintenir dans un état.
+Gaspiller;Dépenser de façon inutile et déraisonnable.
+Gâter;Altérer la qualité d'une chose ou combler d'attentions.
+Gêner;Entraver le mouvement ou causer une gêne physique.
+Générer;Produire, créer ou donner naissance à un résultat.
+Gérer;Administrer et organiser des ressources de façon avisée.
+Glisser;Se déplacer d'un mouvement continu sur une surface lisse.
+Gonfler;Remplir d'air ou de gaz pour augmenter le volume.
+Goûter;Savourer un aliment pour en apprécier le goût.
+Gouverner;Diriger les affaires publiques d'un État ou une entité.
+Grandir;Augmenter en taille ou développer ses facultés.
+Gratter;Frotter la peau ou une surface avec les ongles ou un outil.
+Grommeler;Marmonner des paroles mécontentes entre ses dents.
+Guider;Montrer le chemin à suivre ou diriger une action.
+Guérir;Restaurer la santé après une maladie ou une blessure.
+Habiller;Couvrir le corps humain avec des vêtements.
+Habiter;Résider de manière durable dans un logement.
+Hésiter;Faire preuve d'incertitude avant de prendre une décision.
+Homme;Être humain adulte de sexe masculin.
+Honorer;Manifester du respect ou rendre hommage à quelqu'un.
+Hurler;Pousser des cris très forts sous le coup de la douleur.
+Ignorer;Ne pas connaître un fait ou feindre de ne pas voir.
+Illuminer;Éclairer abondamment ou donner un éclat radieux.
+Illustrer;Éclairer un texte par des images ou des exemples.
+Imaginer;Concevoir mentalement une idée ou une image absente.
+Imiter;Reproduire l'apparence, les gestes ou la voix de quelqu'un.
+Impacter;Avoir un effet important ou causer un choc.
+Impliquer;Engager une personne dans une affaire ou comprendre.
+Importer;Faire venir des marchandises de l'étranger ou importer.
+Imposer;Prescrire une obligation stricte ou soumettre à un impôt.
+Impressionner;Faire une impression forte et marquante sur l'esprit.
+Imprimer;Fixer des caractères ou visuels sur du papier par encrage.
+Inaugurer;Ouvrir solennellement un monument ou un service.
+Inciter;Pousser quelqu'un à accomplir une action donnée.
+Incliner;Pencher un objet ou une partie du corps dans un sens.
+Inclure;Contenir dans un tout ou intégrer un élément.
+Indiquer;Montrer du doigt ou donner une information précise.
+Informer;Porter des faits ou des renseignements à la connaissance d'autrui.
+Inhumer;Déposer un corps humain en terre selon des rites.
+Initier;Introduire quelqu'un à la connaissance d'une discipline.
+Inscrire;Inscrire un nom sur une liste officielle ou graver.
+Insérer;Introduire un objet étroit à l'intérieur d'un autre.
+Insister;Maintenir une demande avec fermeté et persistance.
+Inspecter;Examiner avec une attention extrême pour contrôler.
+Inspirer;Inhaler de l'air ou donner une idée créative.
+Installer;Mettre en place des équipements ou s'aménager un lieu.
+Instruire;Transmettre des savoirs théoriques ou étudier une cause.
+Intégrer;Incorporer un élément au sein d'un ensemble structuré.
+Intensifier;Rendre plus fort, plus dense ou plus rapide.
+Interdire;Défendre formellement de faire une action.
+Intéresser;Captiver l'attention ou présenter un avantage.
+Interroger;Poser des questions à une personne pour obtenir des réponses.
+Interrompre;Arrêter temporairement le cours d'une action.
+Intervenir;Prendre part à une action pour modifier son cours.
+Introduire;Faire entrer un objet dans un espace ou présenter.
+Inventer;Concevoir un objet ou un principe absolument nouveau.
+Inverser;Changer l'ordre ou la disposition des éléments d'un tout.
+Investir;Placer des fonds financiers en vue d'un rendement.
+Inviter;Prier quelqu'un de se rendre à une réunion ou fête.
+Isoler;Séparer complètement un élément de son environnement.
+Jardin;Terrain où l’on cultive des plantes ou des fleurs.
+Jeter;Lancer un objet dans l'espace en déployant de la force.
+Jeu;Activité récréative fondée sur des règles ou des conventions.
+Joindre;Mettre en contact deux parties ou joindre un document.
+Jouer;S'adonner à un jeu ou pratiquer un instrument de musique.
+Jour;Période pendant laquelle le soleil éclaire un lieu.
+Juger;Porter une appréciation morale ou rendre une sentence.
+Jurer;Affirmer solennellement en prenant un témoin sacré.
+Justifier;Démontrer la légitimité ou la conformité d'un acte.
+Lancer;Propulser un objet dans une direction donnée.
+Langue;Système de signes et de règles utilisé pour communiquer.
+Laver;Nettoyer avec de l'eau et un produit dégraissant.
+Lever;Hisser plus haut ou se dresser debout depuis son lit.
+Libérer;Rendre sa liberté à un captif ou dégager un espace.
+Lier;Attacher ensemble à l'aide d'une corde ou lier d'amitié.
+Limiter;Fixer des bornes strictes à l'étendue d'une chose.
+Lire;Déchiffrer des signes graphiques pour en saisir le sens.
+Livre;Assemblage de pages portant un texte ou des images.
+Loger;Procurer un toit ou résider dans un endroit délimité.
+Louer;Payer un loyer pour l'usage d'un bien ou faire des éloges.
+Lumière;Rayonnement visible qui permet de distinguer les objets.
+Lutter;Opposer une résistance ferme contre une agression.
+Main;Partie du corps située au bout du bras et servant à saisir.
+Maintenir;Garder dans un état fixe ou soutenir une affirmation.
+Maison;Bâtiment destiné à l’habitation.
+Manger;Absorber des aliments solides par la bouche.
+Manquer;Ne pas être présent ou rater une cible visée.
+Marcher;Se déplacer à pied en posant alternativement les pieds.
+Marquer;Laisser une trace durable ou inscrire un point dans un jeu.
+Mener;Conduire une action ou guider un groupe d'individus.
+Mer;Grande étendue d’eau salée.
+Mère;Femme qui a donné naissance à un ou plusieurs enfants.
+Mesurer;Évaluer une grandeur au moyen d'un outil calibré.
+Mettre;Placer un objet dans un endroit donné ou porter un habit.
+Modifier;Changer partiellement la forme ou le contenu d'un tout.
+Monde;Ensemble des êtres humains ou totalité de ce qui existe.
+Monter;S'élever vers le haut ou assembler des pièces mécaniques.
+Montrer;Rendre visible un objet ou indiquer une direction.
+Mordre;Saisir ou couper avec les dents.
+Mourir;Cesser définitivement de vivre.
+Musique;Art d’organiser les sons selon le rythme et la mélodie.
+Nager;Se déplacer à la surface ou sous l'eau par des mouvements.
+Naître;Venir au monde, commencer à exister.
+Nettoyer;Enlever les saletés déposées sur une surface.
+Nommer;Donner un nom précis ou nommer à une fonction.
+Noter;Consigner par écrit ou attribuer un score évaluatif.
+Nourrir;Fournir la nourriture nécessaire à la vie d'un être.
+Nuit;Période comprise entre le coucher et le lever du soleil.
+Obéir;Exécuter fidèlement les ordres donnés par une autorité.
+Obtenir;Parvenir à se faire accorder une chose demandée.
+Occuper;Remplir un espace ou employer son temps disponible.
+Offrir;Faire don d'un objet ou proposer un service gratuitement.
+Opérer;Effectuer une intervention chirurgicale ou technique.
+Ordinateur;Appareil électronique qui traite et stocke des informations.
+Organiser;Planifier et agencer les détails d'une activité.
+Oublier;Perdre le souvenir d'une information ou d'un événement.
+Ouvrir;Donner accès à un espace fermé en écartant le vantail.
+Parler;Exprimer sa pensée par la voix articulée.
+Partager;Diviser une masse en parts ou s'associer à une idée.
+Partir;Quitter un lieu pour se rendre vers une autre destination.
+Passer;Se déplacer d'un point à un autre ou franchir une étape.
+Payer;Donner une somme d'argent en contrepartie d'un bien.
+Pays;Territoire organisé sous une autorité politique.
+Penser;Utiliser ses facultés mentales pour analyser et juger.
+Perdre;Égarer un objet ou subir une défaite dans un jeu.
+Père;Homme qui a un ou plusieurs enfants.
+Permettre;Donner le droit d'accomplir une action donnée.
+Personne;Être humain considéré individuellement.
+Peser;Évaluer la masse d'un objet sur une balance.
+Place;Espace disponible ou emplacement occupé par quelqu’un ou quelque chose.
+Placer;Installer à un endroit précis ou investir des fonds.
+Pleurer;Verser des larmes sous le coup d'une émotion vive.
+Porte;Ouverture aménagée dans un mur et munie d’un élément mobile.
+Porter;Soutenir une charge et la déplacer avec soi.
+Poser;Mettre à plat sur une surface stable ou poser une question.
+Pousser;Exercer une pression pour déplacer un objet au loin.
+Pouvoir;Avoir la capacité ou la permission d'agir.
+Pratiquer;Exercer régulièrement une activité, un sport ou un art.
+Préciser;Apporter des détails explicatifs supplémentaires.
+Prendre;Saisir entre ses mains ou s'approprier un bien.
+Préparer;Organiser par avance les éléments d'un projet.
+Présenter;Montrer une personne ou exposer un sujet devant d'autres.
+Prévenir;Avertir par avance d'un risque ou devancer un besoin.
+Produire;Donner naissance à un bien par le travail ou la terre.
+Profiter;Tirer un avantage favorable d'une situation.
+Proposer;Soumettre une idée ou une offre au choix d'autrui.
+Protéger;Mettre à l'abri des dangers, des blessures ou des attaques.
+Prouver;Démontrer la vérité d'un fait par des preuves irréfutables.
+Publier;Rendre public un texte en le faisant imprimer ou diffuser.
+Question;Demande formulée pour obtenir une réponse ou une information.
+Quitter;S'éloigner définitivement ou temporairement d'un lieu.
+Raconter;Faire le récit détaillé d'un événement réel ou fictif.
+Ramasser;Collecter ce qui est dispersé sur le sol.
+Ranger;Remettre des objets à la place qui leur est réservée.
+Rappeler;Téléphoner à nouveau ou se souvenir d'un fait ancien.
+Recevoir;Prendre livraison d'un colis ou accueillir un hôte.
+Rechercher;Mener des investigations pour trouver un objet ou une vérité.
+Reconnaître;Identifier une personne déjà vue ou admettre un fait.
+Refuser;Exprimer un rejet catégorique face à une proposition.
+Regarder;Porter son attention visuelle vers un objet précis.
+Rejoindre;Rejoindre une personne ou intégrer un groupe constitué.
+Remarquer;Déceler un détail particulier grâce à ses sens.
+Remplacer;Prendre la place d'un autre objet ou personne.
+Remplir;Introduire une substance jusqu'à occuper tout le volume.
+Rencontrer;Croiser une personne et échanger avec elle.
+Rendre;Restituer un bien à son propriétaire d'origine.
+Renoncer;Abandonner un droit, un titre ou une entreprise.
+Réparer;Remettre en bon état un objet cassé ou endommagé.
+Répéter;Dire à nouveau la même chose pour fixer dans la mémoire.
+Répondre;Fournir une explication orale ou écrite à une question.
+Représenter;Incarner une personne ou figurer un objet par le dessin.
+Résoudre;Trouver une solution satisfaisante à une difficulté.
+Respirer;Absorber et rejeter l'air ambiant par les poumons.
+Ressembler;Avoir des traits physiques ou moraux identiques.
+Rester;Demeurer dans un lieu sans en bouger.
+Retirer;Enlever un objet de sa position ou encaisser de l'argent.
+Retourner;Revenir à son point de départ ou retourner une face.
+Réussir;Mener une affaire à un résultat couronné de succès.
+Révéler;Dévoiler au grand jour un secret ou une vérité cachée.
+Revoir;Voir à nouveau une personne ou relire un dossier.
+Rire;Exprimer la joie par un mouvement de la bouche et des sons.
+Risquer;S'exposer sciemment à la possibilité d'un danger.
+Rouler;Faire avancer un véhicule équipé de roues.
+Rue;Voie située dans une ville et bordée de constructions.
+Sauter;Franchir un obstacle en s'élançant brusquement.
+Sauver;Tirer d'un danger grave ou mettre en sécurité.
+Savoir;Posséder la connaissance théorique d'une science.
+Séparer;Mettre de la distance entre deux objets adjacents.
+Servir;Être utile à un usage ou apporter les plats à table.
+Signaler;Avertir d'un risque ou indiquer la présence d'un fait.
+Signifier;Avoir un sens précis ou exprimer une volonté.
+Soigner;Apporter des soins médicaux pour guérir un malade.
+Soleil;Étoile autour de laquelle la Terre et les autres planètes gravitent.
+Sortir;Quitter l'intérieur d'un bâtiment pour aller dehors.
+Soumettre;Présenter à l'examen d'une autorité ou dompter.
+Souhaiter;Désirer l'accomplissement d'un vœu pour soi ou autrui.
+Soutenir;Maintenir un corps lourd pour l'empêcher de tomber.
+Souvenir;Conserver en mémoire l'image d'un événement passé.
+Subir;Essuyer une épreuve pénible sans pouvoir l'éviter.
+Suivre;Se déplacer derrière un guide ou respecter une méthode.
+Supprimer;Enlever définitivement un élément d'un ensemble.
+Surprendre;Étonner vivement par un événement imprévu.
+Surveiller;Observer attentivement pour éviter toute dérive.
+Table;Meuble composé d’un plateau horizontal et de pieds.
+Taper;Frapper sur une touche ou donner un coup sec.
+Temps;Durée dans laquelle se succèdent les événements.
+Tendre;Déployer une corde en la tirant ou tendre la main.
+Tenir;Saisir fermement avec la main pour maintenir.
+Tenter;Faire un essai pour réussir une action ardue.
+Terminer;Achever la toute dernière étape d'une tâche.
+Terre;Planète où vivent les êtres humains; sol sur lequel on marche.
+Tirer;Exercer une force pour déplacer un objet vers soi.
+Tomber;Perdre son équilibre et descendre au sol sous son poids.
+Toucher;Entrer en contact physique au moyen de la peau.
+Tourner;Faire effectuer une rotation autour d'un axe.
+Traduire;Transposer un texte dans une autre langue.
+Traiter;Soigner un malade ou traiter un sujet d'étude.
+Transporter;Déplacer des biens d'un point A à un point B.
+Travailler;Déployer des efforts pour réaliser une tâche.
+Traverser;Parcourir un espace de part en part.
+Trouver;Découvrir ce qui était cherché ou inconnu.
+Tuer;Mettre fin à la vie d'un être vivant.
+Utiliser;Employer un outil pour obtenir un résultat.
+Vaincre;Remporter une victoire décisive sur un ennemi.
+Valider;Confirmer l'exactitude ou la légalité d'un document.
+Vendre;Céder un bien matériel en échange de fonds monétaires.
+Venir;Se déplacer depuis un lieu distant vers l'interlocuteur.
+Vérifier;Examiner si un fait correspond à la norme définie.
+Vider;Extraire tout ce qui est contenu dans un volume.
+Ville;Agglomération importante où se concentrent habitants et activités.
+Viser;Orienter un instrument vers une cible délimitée.
+Visiter;Explorer un site ou rendre visite à un ami.
+Vivre;Conserver ses fonctions biologiques actives.
+Voir;Percevoir les rayons lumineux au moyen des yeux.
+Voiture;Véhicule automobile conçu principalement pour transporter des personnes.
+Voler;Se maintenir dans les airs ou dérober un objet.
+Voter;Exprimer son choix lors d'une élection.
+Voyager;Effectuer un parcours au loin pour affaires ou loisirs.
+Wagon;Véhicule ferroviaire destiné au transport de voyageurs ou de marchandises.
+Wagonnet;Petit wagon utilisé dans les mines ou les chantiers.
+Walkyrie;Vierge guerrière de la mythologie nordique.
+Wallon;Relatif à la Wallonie ou à ses habitants en Belgique.
+Warrant;Titre de gage commercial donnant droit à une garantie.
+Water-polo;Sport aquatique d'équipe se jouant avec un ballon dans un bassin.
+Watt;Unité de mesure de puissance électrique du Système international.
+Wattman;Conducteur d'un tramway électrique.
+Web;Ensemble des pages et ressources accessibles sur le réseau Internet.
+Webcam;Caméra vidéo conçue pour être reliée à un ordinateur.
+Wertherianisme;Attitude romantique d'abattement et de mélancolie.
+Whig;Membre de l'ancien parti politique libéral britannique.
+Whisky;Eau-de-vie produite par la distillation de céréales fermentées.
+Wigwam;Habitation traditionnelle en forme de dôme de certains peuples autochtones.
+Winch;Treuil à axe vertical utilisé sur les voiliers pour étarquer les manœuvres.
+Wisigoth;Membre d'une branche des Goths ayant fondé un royaume en Occident.
+Witloof;Nom flamand de l'endive en Belgique.
+Wolfram;Élément chimique métallique plus communément appelé tungstène.
+ombat;Mammifère marsupial fouisseur vivant en Australie.
+Wurtien;Relatif à la dernière grande glaciation quaternaire des Alpes.
+Xénon;Élément chimique gazeux rare et inodore.
+Xénophobe;Qui manifeste de l'hostilité ou de la crainte envers les étrangers.
+Xérophile;Se dit d'une plante adaptée aux milieux très secs.
+Xylophone;Instrument de musique à percussion composé de lames de bois.
+Xylographe;Artiste ou artisan qui gravait sur bois.
+Yacht;Navire de plaisance ou de course à voile ou à moteur.
+Yack;Grand mammifère ruminant des hautes régions de l'Asie centrale.
+Yatagan;Sabre courbe traditionnel d'origine turque sans garde.
+Yeux;Organes de la vue chez l'être humain et les animaux.
+Yogi;Personne qui pratique assidûment le yoga.
+Yole;Embarcation légère et étroite mûe à l'aviron.
+Youpala;Dispositif à roulettes permettant à un bébé d'apprendre à marcher.
+Yttrium;Élément chimique métallique appartenant aux terres rares.
+Yuan;Unité monétaire officielle de la République populaire de Chine.
+Yuccas;Plante des régions arides caractérisée par des feuilles roides et aiguës.
+Zèbre;Mammifère équidé sauvage d'Afrique à la robe rayée de noir et blanc.
+Zèle;Dévouement vif et enthousiaste au service d'une cause ou d'une tâche.
+Zénith;Point du ciel situé directement à la verticale de l'observateur.
+Zéphyr;Vent doux et agréable venant généralement de l'ouest.
+Zéro;Chiffre indiquant l'absence de quantité ou origine des mesures.
+Zest;Zeste d'agrume ou petite chose de très faible valeur.
+Zeste;Morceau découpé dans l'écorce extérieure d'un citron ou d'une orange.
+Zigzag;Ligne brisée présentant des angles alternés.
+Zinc;Métal gris-bleu résistant à la corrosion utilisé en couverture.
+Zirconium;Élément chimique métallique très résistant à la chaleur.
+Zodiacal;Relatif au zodiaque ou aux constellations célestes.
+Zodiaque;Zone de la sphère céleste traversée par le Soleil et les planètes.
+Zone;Étendue de territoire présentant des caractéristiques spécifiques.
+Zoologie;Branche de la biologie consacrée à l'étude des animaux.
+Zoologue;Scientifique spécialiste de la zoologie et de la faune.
+Zoom;Objectif photographique à focale variable.
+Zozoter;Prononcer les sons s et z de manière défectueuse en les remplaçant par ch ou j.
+Zut;Exclamation familière servant à exprimer le regret ou le mécontentement.
+Zymotique;Qui se rapporte aux processus de fermentation.
